@@ -1,9 +1,3 @@
-
-# AI Tech Stack Recommender
-
-## Project Overview
-The AI Tech Stack Recommender is a Python-based recommendation system that suggests career paths according to users' skills and interests.
-
 ## Technologies Used
 - Python
 - Pandas
