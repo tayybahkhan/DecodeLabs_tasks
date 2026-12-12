@@ -1,0 +1,12 @@
+
+job_role,skills,tools
+Data Scientist,"Python, SQL, Machine Learning, Data Analysis","Pandas, NumPy, Jupyter"
+DevOps Engineer,"AWS, Docker, Kubernetes, CI/CD, Linux, Automation","Jenkins, Git, Terraform"
+Backend Developer,"Java, Python, SQL, APIs","Django, Flask, MySQL"
+Frontend Developer,"HTML, CSS, JavaScript, React","Bootstrap, Tailwind, VS Code"
+AI Engineer,"Python, Deep Learning, Machine Learning, NLP","TensorFlow, PyTorch, Scikit-learn"
+Data Analyst,"SQL, Excel, Python, Data Visualization","Power BI, Tableau, Pandas"
+Cybersecurity Engineer,"Networking, Linux, Security, Python","Wireshark, Kali Linux, Nmap"
+Cloud Engineer,"AWS, Azure, Cloud Computing, Linux","Docker, Terraform, Kubernetes"
+Mobile App Developer,"Java, Kotlin, Android, Programming","Android Studio, Firebase"
+Database Administrator,"SQL, Database Management, Backup, Security","MySQL, PostgreSQL, MongoDB"
